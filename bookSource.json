@@ -9899,7 +9899,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·国漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceName": "看漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.kanman.com",
@@ -9948,7 +9948,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·国漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceName": "漫客栈子",
   "bookSourceType": 2,
   "bookSourceUrl": "http://comic.mkzhan.com",
@@ -9999,7 +9999,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·国漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceName": "快看漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.kuaikanmanhua.com/",
@@ -10050,7 +10050,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·国漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceName": "漫客栈吧",
   "bookSourceType": 2,
   "bookSourceUrl": "https://comic.mkzhan.com/",
@@ -10097,7 +10097,7 @@
  {
   "bookSourceName": "4399漫画网",
   "bookSourceUrl": "http://www.4399manhua.com",
-  "bookSourceGroup": "漫画·国漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 4399漫画网 v1.0.3",
   "exploreUrl": "",
@@ -10141,7 +10141,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·日漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceName": "铅笔漫画（优）",
   "bookSourceType": 2,
   "bookSourceUrl": "http://www.xmanhua.com#Haxc1107",
@@ -10199,7 +10199,7 @@
  {
   "bookSourceName": "少年ジャンプ＋",
   "bookSourceUrl": "https://shonenjumpplus.com",
-  "bookSourceGroup": "漫画·日漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 少年ジャンプ＋ v1.2.0 | 注：超200话的系列目录可能截断，部分章节需购买",
   "exploreUrl": "",
@@ -10244,7 +10244,7 @@
  {
   "bookSourceName": "サンデーうぇぶり",
   "bookSourceUrl": "https://www.sunday-webry.com",
-  "bookSourceGroup": "漫画·日漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 サンデーうぇぶり v1.0.0 | 注：目录只取最近约100条，长篇中间章节可能缺失",
   "exploreUrl": "",
@@ -10288,7 +10288,7 @@
  {
   "bookSourceName": "咚漫",
   "bookSourceUrl": "https://www.dongmanmanhua.cn",
-  "bookSourceGroup": "漫画·韩漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 咚漫 v1.0.6",
   "enabled": true,
@@ -10326,7 +10326,7 @@
  {
   "bookSourceName": "漫小肆",
   "bookSourceUrl": "https://www.mxshm.top",
-  "bookSourceGroup": "漫画·韩漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 漫小肆 v1.0.0",
   "enabled": true,
@@ -10364,7 +10364,7 @@
  {
   "bookSourceName": "LINE WEBTOON",
   "bookSourceUrl": "https://www.webtoons.com",
-  "bookSourceGroup": "漫画·韩漫",
+  "bookSourceGroup": "漫画·综合",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 LINE WEBTOON v1.0.0",
   "exploreUrl": "",
