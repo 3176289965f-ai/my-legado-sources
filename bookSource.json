@@ -1,7 +1,7 @@
 [
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "海词精选（海词）",
   "bookSourceType": 0,
   "bookSourceUrl": "http://dict.cn",
@@ -37,7 +37,7 @@
  },
  {
   "bookSourceComment": "なな酱ゃ帮忙正文图片解密\n情无羁帮忙解决了正文是图片和纯字的判断if else \n壬二酸于2025.4.1 ",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "国学汉籍",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.gxhj.com/",
@@ -73,7 +73,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "飞卢小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://tongren.faloo.com#",
@@ -119,7 +119,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "飞卢小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://b.faloo.com",
@@ -183,7 +183,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "追书神器",
   "bookSourceType": 0,
   "bookSourceUrl": "http://b.zhuishushenqi.com/",
@@ -225,7 +225,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "刺猬猫备用",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.ciweimao.com",
@@ -269,7 +269,7 @@
  },
  {
   "bookSourceComment": "最新测试版可用",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "阅友小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://goway.reader.yueyouxs.com#",
@@ -329,7 +329,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "绾书文学网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://app.wanshu.com",
@@ -369,7 +369,7 @@
  },
  {
   "bookSourceComment": "//by 尐哖(2023.05.29)\n//Thomas(2023.06.04)改\n//阅读版本不能太旧，必须有java.HMacBase64。\n//获取正文链接需要加密参数，章节多了加载会很慢，请耐心等待\nurl = `https://xgmf.zuanqianyi.com/glory/free/${uid},`;\nbody = JSON.stringify(body);\nsign = java.HMacBase64(body+\"8cfaaedef7a7e24a716732ff5428958f\",\"HmacSHA256\",\"wj3imab73kwceuf51lf01ORHe2cmo8X0YrZwF4p2uv3WEfmqxrT2oIBwRFRNErXW20UKal15ZTDdxPKU43puZFqcuXkvrQmadhp1wn6YPEDO4WRgInp8NNNQo4uNsWF1CELOzx7yPOS4pQbhTRWB4qRm0a4ENIegN0SH7K2STbsyaCuWh7m7s3rTpb5dK3CcDdsT35vo0xNbPZI2dJmKoIeKk9p3YhBLNWp9WoZqn9Qihpvn4nvgJzVSacgy2MTo\");\nurl + JSON.stringify({\n  \"body\": body,\n  \"headers\": {\n    \"sign\": sign\n  },\n  \"method\": \"POST\"\n});",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "西瓜小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://xgmf.zuanqianyi.com",
@@ -436,7 +436,7 @@
  },
  {
   "bookSourceComment": "*By_聆听月与悦-2025.1.30",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "大美书网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dameishuwang.net/",
@@ -487,7 +487,7 @@
  },
  {
   "bookSourceComment": "源作者:qaz1749，该书源无发现功能，网站目前暂时不需要梯子，也没有机器人验证和登录要求",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "新笔趣阁",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biquges123.com",
@@ -532,7 +532,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "QQ浏览器",
   "bookSourceType": 0,
   "bookSourceUrl": "https://so.html5.qq.com/",
@@ -577,7 +577,7 @@
  },
  {
   "bookSourceComment": "\"一天一个新书源\"-20210809",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "纵横中文",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.zongheng.com",
@@ -620,7 +620,7 @@
  },
  {
   "bookSourceComment": "//搜索必需6～20个字符之间，即3～7个汉字以内。",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "破万卷吧（魔法）",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.powanjuan.cc/",
@@ -682,7 +682,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "若夏网网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.ruoxia.com/",
@@ -727,7 +727,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "QQ阅读",
   "bookSourceType": 0,
   "bookSourceUrl": "https://book.qq.com",
@@ -789,7 +789,7 @@
  },
  {
   "bookSourceComment": "最新测试版可用",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "阅友网络",
   "bookSourceType": 0,
   "bookSourceUrl": "https://goway.reader.yueyouxs.com",
@@ -844,7 +844,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "宠耳小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.txt520.com#",
@@ -894,7 +894,7 @@
  },
  {
   "bookSourceComment": "//搜索间隔30秒",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全本小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.apap.net",
@@ -943,7 +943,7 @@
  },
  {
   "bookSourceComment": "彩虹（耽美）",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "甜梦文库",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.tmwk9.com",
@@ -1000,7 +1000,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "百度小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://novelapi.baidu.com/",
@@ -1055,7 +1055,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "宜搜小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://api.ieasou.com#",
@@ -1107,7 +1107,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "话本小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://so.ihuaben.com/search?keyword=我是",
@@ -1145,7 +1145,7 @@
  },
  {
   "bookSourceComment": "比较奇特的一个书源",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "画本阅读（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://so.ihuaben.com",
@@ -1182,7 +1182,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "无奈书库",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.52shuku123.org",
@@ -1234,7 +1234,7 @@
  },
  {
   "bookSourceComment": "自制，和另一版本的52书库比起来能搜到的书多一点，女性向多一些",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "52书库1",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.52shukuw.cc",
@@ -1274,7 +1274,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "黑岩小说2[w2]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://w2.heiyan.com/",
@@ -1343,7 +1343,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "炎上书屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://book.zri.moe",
@@ -1387,7 +1387,7 @@
  },
  {
   "bookSourceComment": "http://m.youdian5.com/\nhttps://m.bayizww.com/",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "八一.mu",
   "bookSourceType": 0,
   "bookSourceUrl": "http://m.youdian5.com/",
@@ -1432,7 +1432,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "爱爱中文网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.i25zw.com",
@@ -1483,7 +1483,7 @@
  },
  {
   "bookSourceComment": "25.4.27",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "桔纸书屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.juzhishuwu.com/",
@@ -1528,7 +1528,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "飞卢小说2",
   "bookSourceType": 0,
   "bookSourceUrl": "https://wap.faloo.com",
@@ -1582,7 +1582,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "秋风书屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.qiufengshuwu.com#",
@@ -1636,7 +1636,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "得间小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.idejian.com#渊呀",
@@ -1685,7 +1685,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "霹雳书坊",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.pilisf.com",
@@ -1742,7 +1742,7 @@
  },
  {
   "bookSourceComment": "20241025修复发现\n20240222By_zhbyjm77833\n免费：vip=0\n全部：vip=9",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "纵横中文网api[搜书专用]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.zongheng.com/##zhbyjm7783",
@@ -1811,7 +1811,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "齐鲁文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.qiluwx.com##测试",
@@ -1877,7 +1877,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "笔趣阁",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biquge345.com/##细雨尘寰",
@@ -1921,7 +1921,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "齐鲁文学（修复正文下一页）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.qiluwx.com#测试",
@@ -1987,7 +1987,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "七猫小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://api-bc.wtzw.com#",
@@ -2049,7 +2049,7 @@
  },
  {
   "bookSourceComment": "25.4.16\n需要挂梯",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "思兔阅读",
   "bookSourceType": 0,
   "bookSourceUrl": "https://sto55.com/",
@@ -2098,7 +2098,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "荣成看书",
   "bookSourceType": 0,
   "bookSourceUrl": "https://101kan.com/##细雨尘寰",
@@ -2150,7 +2150,7 @@
  },
  {
   "bookSourceComment": "其他源的小说内容错误，然后自己手写",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "ryw笔趣阁78",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biquge78.cc",
@@ -2196,7 +2196,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "趣书网吧",
   "bookSourceType": 0,
   "bookSourceUrl": "https://qubook.org/##@遇知",
@@ -2257,7 +2257,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "黑岩小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.heiyan.com#玄奇21.0202",
@@ -2314,7 +2314,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "顶点小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dingdian888.com/",
@@ -2352,7 +2352,7 @@
  },
  {
   "bookSourceComment": "使用记得开魔法。目前只支持搜索书名，最好直接去搜全名。只搜部分的话会容易被海量无关结果淹没。。。\n还待添加的功能：支持卷名、支持简介分段、搜索结果二次筛选、搜索为空时给予反馈",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "风扇枕说（日语）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://kakuyomu.jp/",
@@ -2391,7 +2391,7 @@
  },
  {
   "bookSourceComment": "//2025.8.9 ◎夜泽川◎",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "群小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.qunxs.com",
@@ -2448,7 +2448,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "群小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.qunxs.com",
@@ -2502,7 +2502,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "趣悦免费小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://vreader.vivo.com.cn/",
@@ -2554,7 +2554,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋 修复正文下一页\n和解决出现“文章不存在” 获取不到内容的情况\n修复已知问题\n//2025/1/28",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "兔九三",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.tu93.org",
@@ -2622,7 +2622,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "豆腐阅读",
   "bookSourceType": 0,
   "bookSourceUrl": "http://api.doufu.me/",
@@ -2669,7 +2669,7 @@
  },
  {
   "bookSourceComment": "网站外观看着和 69书吧 挺像，但实际网页结构元素什么的不一样（69好书是完全一样，规则都可以通用），估计是个蹭名字的？不过我找了几本连载的书看了下正文内容倒是基本一样，可能是爬的 69书吧？所以也不必在乎是真是假了，能用就行（毕竟能直连又没人机验证，当个平替也不错~\n另外，该网站默认是繁体的，网页加载完成后会执行 JS 根据浏览器语言转为简体，但书源是需要手动转的，不过我也看了，这网站默认的繁体其实也是直接机器简繁转换的（毕竟这些小说本身都是简体发布的），所以转换回来后就和小说本身内容一样了。",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "太极书吧",
   "bookSourceType": 0,
   "bookSourceUrl": "https://69shux.co",
@@ -2733,7 +2733,7 @@
  },
  {
   "bookSourceComment": "https://jt12.de/SYV2/2023/03/25/6/58/48/1679698728641e2b28dfb06.json\nby.酷安@在上温某某\n迷迭补发现列表\n源变量\n✱✱输入数字 变更发现列表：\n1  男榜+女榜  (默认列表)\n2  女榜+男榜\n3  仅男榜\n4  仅女榜\n5  旧的发现列表\n✱若发现列表没变更，长按列表顶栏，弹出菜单选“刷新”，收起列表再摊开。",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "多看阅读",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.duokan.com/",
@@ -2792,7 +2792,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "绾书文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://api.wanshu.com",
@@ -2838,7 +2838,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "红薯网站",
   "bookSourceType": 0,
   "bookSourceUrl": "https://g.hongshu.com/",
@@ -2878,7 +2878,7 @@
  },
  {
   "bookSourceComment": "//2024.10.11by.◎GEd520◎\n//重定向",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "福书网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://m.fushutxt.cc",
@@ -2928,7 +2928,7 @@
  },
  {
   "bookSourceComment": "// Error: 源地址不是http链接\n\n聆听月与悦-8.20\n                  (๑′ᴗ‵๑)Ｉ Lᵒᵛᵉᵧₒᵤ\n",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全本小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.quanbenxiaoshuo.com",
@@ -2976,7 +2976,7 @@
  },
  {
   "bookSourceComment": "// Error: 源地址不是http链接\n\n*同源〖https://www.biqu10.cc/〗\n和www.10tran.com\n┍　　　　书源作者：萌  新　　　　┒\n├───┬────────────┤\n│！免责│本书源只提供代码进行技术│\n│！声明│交流，请于２４小时后删除│\n├───┴────────────┤",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "笔趣阁70",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biqu10.cc/",
@@ -3035,7 +3035,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "中文书城",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.cread.com",
@@ -3099,7 +3099,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "QQ阅读[网页]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://book.qq.com/",
@@ -3166,7 +3166,7 @@
  },
  {
   "bookSourceComment": "/*\n星空免费小说\thttps://api-bc.zonghengxiaoshuo.com\n熊猫脑洞小说\nhttps://api-bc.xmxsapp.com\n七猫免费小说\nhttps://api-bc.wtzw.com\n*/\napi_Params = {\n\t\"imei_ip\":\"\",\n\t\"book_privacy\":\"1\",\n\t\"read_preference\":\"0\"\n\t};\n\t\n\tfunction sign($){\n\t\ts = $.replace(/&/g,\"\") + \"d3dGiJc651gSQ8w1\";\n\t\treturn String(java.md5Encode(s));\n\t};\n\t\n\tfunction body($){\n\t\tif(!/app/.test(JSON.stringify($))){\n\t\t\tif(/chapter/.test(link_Urlpath)){\n\t\t\t\tapi_Params = {};}\n\t\t\t$ = Object.assign(api_Params, $);}\n\t\telse { $ = $;}\n\ts = Object.keys($).sort().map(key=>key+\"=\"+$[key]).join('&');\n\t\treturn String(s);\n\t};\n\t\nif(headers==\"\"){\n  link_Params.sign = sign(body(link_Params));\n  burl = source.getKey();\n  if(/chapter/.test(link_Urlpath)){\n\t\t\t\tburl = burl.replace(\"api-bc\",\"api-ks\");}\n  url = burl + link_Urlpath + body(link_Params);\n  }",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "星空小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://api-bc.zonghengxiaoshuo.com",
@@ -3218,7 +3218,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "非凡看书",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.feifanks.com",
@@ -3254,7 +3254,7 @@
  },
  {
   "bookSourceComment": "作者 by㋈\n10/5决定修改搜索地址\n{{url=source.getKey();\ncookie.removeCookie(url)}}/search?keyword={{key}}&page={{page}}\n旧地址如下↓\nhttp://www.tcwxx.com/search?keyword={{key}}&page={{page}}",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "同创文学",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.tcwxx.com/",
@@ -3307,7 +3307,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "独步小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dbxsd.com#",
@@ -3350,7 +3350,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "坤坤书库（魔法）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.52shuku.vip",
@@ -3387,7 +3387,7 @@
  },
  {
   "bookSourceComment": "20231123 整体修复-尐哖\n旧域名：https://api.aixdzs.com",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "爱下小说（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://apiv2hans.aixdzs.com##@尐哖",
@@ -3449,7 +3449,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋\n目录url by= = \n2025/2/8",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "哎呦文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.auwxw.com",
@@ -3494,7 +3494,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "83中文S",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.83zws.com",
@@ -3547,7 +3547,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "趣书小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://qubook.org#",
@@ -3607,7 +3607,7 @@
  },
  {
   "bookSourceComment": "25.6.13",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "无限电子书",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.wxdzs.net/",
@@ -3651,7 +3651,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "纵横中文网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.zongheng.com/",
@@ -3713,7 +3713,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "过期杂志",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.52dzxy.com/",
@@ -3771,7 +3771,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "阿巴小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://xiaoshuo.uc.cn",
@@ -3823,7 +3823,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "爱推书君",
   "bookSourceType": 0,
   "bookSourceUrl": "https://pre-api.tuishujun.com/",
@@ -3888,7 +3888,7 @@
  },
  {
   "bookSourceComment": "20240528By_zhbyjm7783\n目录正文by: youke游客2580",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "凡人小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.washuwx.com",
@@ -3934,7 +3934,7 @@
  },
  {
   "bookSourceComment": "// 2025/1/9 by天天的鸟蛋蛋 修复正文下一页\n我的方法\n@js:\nvar JsDom = Packages.org.jsoup.Jsoup;\nvar Document = Packages.org.jsoup.nodes.Document;\nvar Element = Packages.org.jsoup.nodes.Element;\nvar document = JsDom.parse(src);\nvar png = /next.png/.test(src);\nvar matchResult = src.match(/eval(.function.*)/);\nvar next = matchResult ? matchResult[1] : \"\";\nvar url = next ? eval(next) : \"\";\njava.log(url);\nif (url) {\n    \n    var nextChapterElement = document.select(\"*:contains(下一章)\").first();\n    \n    if (nextChapterElement) {\n        java.log(\"找到下一章，停止执行。\");\n    } else {\n        eval(url.replace(/var/, \"\"));\n    }\n}\n@关耳 的方法\n@js:\nif(java.getString(\"@text.下一章@text\")==\"\"){\nvar png=/next.png/.test(src);\nnext=png?src.match(/eval(.function.*)/)[1]:\"\";\nvar url=next?eval(next):\"\";\n//java.log(url)\nresult = url?eval(url.replace(/var/,\"\")):\"\"\n}",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "中文看",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.zwkan.cc",
@@ -3990,7 +3990,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "森林MU",
   "bookSourceType": 0,
   "bookSourceUrl": "http://23.224.242.55/",
@@ -4035,7 +4035,7 @@
  },
  {
   "bookSourceComment": "/*\n* 同库: 三界文学 -- http://www.3jwx.com\n*/",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "墨坛文学",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.22mt.net/#xsw8093",
@@ -4099,7 +4099,7 @@
  },
  {
   "bookSourceComment": "//By西瓜看书源 2024.12.20\n//网站：www.xiguaks.com\n//提供免费在线阅读小说",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "西瓜看书",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.xiguaks.com",
@@ -4158,7 +4158,7 @@
  },
  {
   "bookSourceComment": "\n创作：by天天的鸟蛋蛋\n20240726_修复搜索\n24/12/13阅读云搜索修复。\n25/3/16 更新阅读云搜索系列 更改搜索",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "54看书-笔趣阁（天天书源）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.54kanshu.com",
@@ -4215,7 +4215,7 @@
  },
  {
   "bookSourceComment": "//2025.6.22 ◎夜泽川◎",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全本小说网5",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.quanben5.com",
@@ -4262,7 +4262,7 @@
  },
  {
   "bookSourceComment": "25.3.7\n需要挂梯\n书评有些恶臭，介意的请删掉书评相关代码",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "小说狂人",
   "bookSourceType": 0,
   "bookSourceUrl": "https://czbooks.net/",
@@ -4313,7 +4313,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "骑士小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.74txts.com",
@@ -4368,7 +4368,7 @@
  },
  {
   "bookSourceComment": "全部 status=0\n连载 status=30\n完结 status=50",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全免小说（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "http://qmbook.taoyuewenhua.net/##@遇知",
@@ -4428,7 +4428,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "稻草书屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dcrbk.com",
@@ -4486,7 +4486,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "多看阅读2",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dkmi.com#",
@@ -4547,7 +4547,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "明月中文",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.mingzw.net",
@@ -4589,7 +4589,7 @@
  },
  {
   "bookSourceComment": "//搜索字数6-20个字符之间\n//基础源来自「一程」",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "手机看书",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.sjks88.com/",
@@ -4638,7 +4638,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "果文学网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.guowx.com",
@@ -4698,7 +4698,7 @@
  },
  {
   "bookSourceComment": "20240126修改发现By_zhbyjm7783",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "趣悦小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://vreader.vivo.com.cn",
@@ -4774,7 +4774,7 @@
  },
  {
   "bookSourceComment": "备用网址: 1080zyk1.com 至 1080zyk5.com \nM3U8视频解析：\nhttps://vip.zykbf.com/?url=",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "优质资源（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.hdzyk.com",
@@ -4818,7 +4818,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "搜书小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.soshu8.com/",
@@ -4864,7 +4864,7 @@
  },
  {
   "bookSourceComment": "20240514By_zhbyjm7783",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "笔趣阁biquge365",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biquge365.net/",
@@ -4918,7 +4918,7 @@
  },
  {
   "bookSourceComment": "http://api.lemiyigou.com\nhttp://api.jmlldsc.com",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "猫眼看书",
   "bookSourceType": 0,
   "bookSourceUrl": "http://api.jmlldsc.com",
@@ -4979,7 +4979,7 @@
  },
  {
   "bookSourceComment": "by_聆听月与悦-2025.5.1",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "手机小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.shoujixs.com/",
@@ -5021,7 +5021,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "第一版主网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.diyibanzhu2.online/",
@@ -5060,7 +5060,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "飘天文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.ptwxz.org",
@@ -5115,7 +5115,7 @@
  },
  {
   "bookSourceComment": "//搜索间隔30秒",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "爱有小说（繁体）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.178yhr.com/",
@@ -5178,7 +5178,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "宜搜小说（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://api.ieasou.com",
@@ -5230,7 +5230,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "奇塔小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.feishuwx.com",
@@ -5273,7 +5273,7 @@
  },
  {
   "bookSourceComment": "//2025.7.22 ◎夜泽川◎",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "完本小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.finalbooks.work",
@@ -5327,7 +5327,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "书旗小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://t.shuqi.com/",
@@ -5393,7 +5393,7 @@
  },
  {
   "bookSourceComment": "2025/6/24\nby天天的鸟蛋蛋 正文解密无需webView",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全本小说quanben",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.quanben.io",
@@ -5437,7 +5437,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "中华典藏",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.diancang.xyz/",
@@ -5482,7 +5482,7 @@
  },
  {
   "bookSourceComment": "BY:溪",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "神话之后",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.shenhuazhihou.com",
@@ -5532,7 +5532,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "平板电子书网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.qiqixs.info/",
@@ -5577,7 +5577,7 @@
  },
  {
   "bookSourceComment": "/* 2023.12.24  by:遇知  制作 */\n\t\njm = Object.keys(link_Params).map((key)=>link_Params[key]).join(\"\");\n_md5 = String(java.md5Encode(jm));\nmd5 = _md5.substring(3,_md5.length-5);\napi_Params = {\n   \"ver\": \"1.6.4\",\n   \"md5\": md5\n};\nbody = Object.assign(link_Params, api_Params);\noption = {'method':'POST','body':JSON.stringify(body)};\nurl = link_Urlpath +\",\"+ JSON.stringify(option);",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "乐读小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://api.book.bookld.com##",
@@ -5634,7 +5634,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "豆腐文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.doufu.me/",
@@ -5676,7 +5676,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "奇书网包",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.xqishuta.com#",
@@ -5743,7 +5743,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "独步小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.dbxsd.com/",
@@ -5795,7 +5795,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "丁丁小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://api.xingliangglobal.com#",
@@ -5847,7 +5847,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "次呀文学",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.115wx.cc",
@@ -5899,7 +5899,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "大米小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.damixs.info",
@@ -5975,7 +5975,7 @@
  },
  {
   "bookSourceComment": "25-04-05 靈狐 制\n25-08-18 修复正文解密\n部分书详情页封面无法访问可使用搜索封面规则",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "3A小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.aaawz.cc",
@@ -6022,7 +6022,7 @@
  },
  {
   "bookSourceComment": "/*\n\tlyq\n\t搜索间隔30秒，很麻烦\n\t如果无法使用搜索，可以先获取书籍的详细网址，然后在开源阅读app的书架页面右上角的“添加网址”处，把书籍网址添加进去即可\n\t*/",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "格格党小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.alshuan.com/",
@@ -6073,7 +6073,7 @@
  },
  {
   "bookSourceComment": "-原作者：酷安 转义字符\n-雨落星辰添加发现规则\n书源问题反馈：961955482",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "笔下文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.bxwxw7.com",
@@ -6123,7 +6123,7 @@
  },
  {
   "bookSourceComment": "24.12.4",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "QQ阅读[男频]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://ubook.reader.qq.com/",
@@ -6183,7 +6183,7 @@
  },
  {
   "bookSourceComment": "套用搜索规则",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "湘潭小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.xs7.com",
@@ -6244,7 +6244,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "冷冷文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www7.lenglengbb.com/",
@@ -6296,7 +6296,7 @@
  },
  {
   "bookSourceComment": "可以加载封面",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "话本小说（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.ihuaben.com",
@@ -6345,7 +6345,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "小说精华阁",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.babahome.net",
@@ -6389,7 +6389,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "爱搬文屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.banwenwu.com",
@@ -6439,7 +6439,7 @@
  },
  {
   "bookSourceComment": "by幕惜&by天天的鸟蛋蛋",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "无限小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://wuxianbook.com",
@@ -6483,7 +6483,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "新天禧小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.tianxibook.com/",
@@ -6525,7 +6525,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "穿越小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.kk169.net",
@@ -6588,7 +6588,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "天意文学",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.tywx.com#",
@@ -6626,7 +6626,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "可乐小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.kelexs.com",
@@ -6687,7 +6687,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "果露小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.xguolu88.com#",
@@ -6737,7 +6737,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "九怀小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.jiuhuaiwenxue.com",
@@ -6787,7 +6787,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "奇漫屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.qimanwu.app",
@@ -6832,7 +6832,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "噼里啪啦（优）",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.biqugeabc.com",
@@ -6874,7 +6874,7 @@
  },
  {
   "bookSourceComment": "@MR.无名",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "酷酷看书网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.kuku3.com/",
@@ -6929,7 +6929,7 @@
  },
  {
   "bookSourceComment": "//2025.6.21 ◎夜泽川◎",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "顶级看书网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.djks5.com",
@@ -6975,7 +6975,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "年代小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.4xiaoshuo.info",
@@ -7051,7 +7051,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "八零电子",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.80zw.la/##细雨尘寰",
@@ -7097,7 +7097,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "小説家になろう",
   "bookSourceType": 0,
   "bookSourceUrl": "https://syosetu.com/",
@@ -7153,7 +7153,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "明智屋",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.mingzw.net/",
@@ -7200,7 +7200,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋\n同模板\nwww.qhdbu.com\nwww.cxyxk.cn\nwww.jdzre.com\nwww.jdzwo.com\nwww.wfdtu.com ",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "青豆小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.jdzwo.com",
@@ -7248,7 +7248,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "望书阁网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://wap.wangshugu.net#",
@@ -7304,7 +7304,7 @@
  },
  {
   "bookSourceComment": "┍　　　　书源作者：萌  新　　　　┒\n├───┬────────────┤\n│！免责│本书源只提供代码进行技术│\n│！声明│交流，请于２４小时后删除│\n└────────────────┘\n书源交流群QQ610296345",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "千凡小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.qfxs123.com/",
@@ -7355,7 +7355,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "不格小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.bugexs.com",
@@ -7403,7 +7403,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "栀子欢网",
   "bookSourceType": 0,
   "bookSourceUrl": "http://m.zhizihuan.com/",
@@ -7454,7 +7454,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "幻想小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.huanxiangxs.com",
@@ -7501,7 +7501,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "群U聚合",
   "bookSourceType": 0,
   "bookSourceUrl": "https://jican.x7go.top",
@@ -7548,7 +7548,7 @@
  },
  {
   "bookSourceComment": "//搜书关键字最少10个字符，即5个汉字。",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "抖音小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.douyinxs.com",
@@ -7597,7 +7597,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "风行.MU",
   "bookSourceType": 0,
   "bookSourceUrl": "https://fxxs3.com",
@@ -7644,7 +7644,7 @@
  },
  {
   "bookSourceComment": "如不能加载请尝试删除书籍，重新搜索添加",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "豆瓣阅读",
   "bookSourceType": 0,
   "bookSourceUrl": "https://read.douban.com",
@@ -7704,7 +7704,7 @@
  },
  {
   "bookSourceComment": "// Error: 源地址不是http链接\n\n当前版本V33\n───────\n点击“书架”的右上角“菜单”->点击“添加网址”->将浏览器中复制到的书籍详情页链接或目录链接填进去，确认后书籍将直接添加到书架\n──────书籍变量设置───────\n用法：\n将“单直跳全逆原图字动静”中任意多个字\n或“[目录url]”或“[正文尾页url]单”\n或“数字#第二页链接#”\n或“[目录尾页url]录”\n放在详情页右上角的书籍变量中，\n确认后点刷新就能触发这些字段对应的功能。\n范围：只控制当前书籍执行指定功能。\n书籍变量格式示范：[http://m.biquku.la/0/425/]全字\n─────⤵\n直：不做目录识别，直接将详情页作为目录页，或以“[目录链接]”格式直接指定目录链接，目录识别错误时可这种做。\n跳：允许目录自动跳转，目录标题说点击跳转时可如此做。\n全：直接显示“预览正文”和查询到的所有章节，跳过章节筛选环节，单页文章和部分筛选后章节不全的小说网站可这样做。\n逆：设置目录章节逆向排序。\n原：设置书籍不进行净化替换，优点是加载正文快速且不会被误删内容，缺点是需要自己写“替换净化”规则并在正文中启用才能净化网站推广文本。\n动：强制设置正文动态加载(正文默认会进行需要动态加载还是静态加载的判断，然后自动切换模式，若判断失误导致本应切换成动态加载却未切换时，可强制设置正文动态加载)。\n静：强制设置正文静态加载(正文默认会进行需要动态加载还是静态加载的判断，然后自动切换模式，若判断失误导致本应保持静态加载却切换成动态加载而使正文加载时间变长时，可强制设置正文静态加载)。\n图：设置成看图模式(默认为图文模式)，只显示图片，不显示文字。\n字：设置成纯字模式(默认为图文模式)，只显示文本，不显示图片。\n─────⤴\n──目录有分页却无翻页按钮或书籍无目录──\n单：无目录打开即正文但有尾页或下一页按钮的书籍，必须设置为单向模式，这样书源会直接将入口页作为正文第一页，并将第一页及其所有下一页共同构造生成“正文1”、“正文2”…的目录形式来阅读，搜索前缀“单^”、书籍变量“单”、添加网址“?单”。\n录：有目录分页但无目录下一页按钮的书籍，可在书籍变量中直接指定复制到的最后目录页链接为目录链接并添加指令“录”，即可自动生成所有目录分页。\n书籍变量：“[https://m.zuizaoxiaoshuo.com/ml/33280_13]录”\n还可复制最后那个目录页链接并在其后加“?录”进行“添加网址”，从而自动生成补全所有目录分页。\n示范链接：“https://m.zuizaoxiaoshuo.com/ml/33280_13/?录”\n辅助生成──无目录打开即正文也无尾页和下一页按钮的书籍，需指定章节数量并用第二页链接作为参考链接生成所有分页。\n书籍变量──220#https://wap.yqshuwang.com/2021n/02/14972_2.html#\n效果说明──根据第二页链接“https://wap.yqshuwang.com/2021n/02/14972_2.html”生成220条章节的目录列表。\n单个章节──目录仅一个章节且这个章节正文中无下一页按钮时，可复制那个章节的正文尾页链接并用指令“单”，便可将所有正文分页构造成章节列表。\n书籍变量──[http://www.yulinzhanye.la/20/20733/532447_9.html]单\n───────功能补充────────\n在导入的书籍链接后加“?”，然后跟着“单直跳全逆原图字动静”中任意多个字或“[目录url]”或“[正文尾页url]单”或“数字#第二页链接#”或“[目录尾页url]录”，也能实现功能增强中描述的效果。\n如：“https://m.30sy.com/book/wonengtingjiannidexitongyin0weichuanshu0/?跳”，会将“https://m.30sy.com/book/wonengtingjiannidexitongyin0weichuanshu0/”对应的书籍加入书架，并设置其目录动态加载。\n添加指令的链接后也可跟URL参数，如“https://m.qubook.net/read.php?id=115393&txt=/TXT/%CA%F5%D0%DE%B4%F3%CE%D7.txt?1051#https://m.qubook.net/read.php?id=115393&txt=/TXT/%CA%F5%D0%DE%B4%F3%CE%D7.txt&yeshu=1#,{\"webView\":true}”这种写法也是可行的。",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "通用书源",
   "bookSourceType": 0,
   "bookSourceUrl": "通用书源",
@@ -7760,7 +7760,7 @@
  },
  {
   "bookSourceComment": "23.9.27\n发现by:尐哖",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "同人小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.trxs.cc/#",
@@ -7812,7 +7812,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "全本同人",
   "bookSourceType": 0,
   "bookSourceUrl": "https://qbtr.cc",
@@ -7855,7 +7855,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "小说·综合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "古龙武侠网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://gulongbbs.com/book/",
@@ -7901,7 +7901,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·轻小说",
+  "bookSourceGroup": "小说",
   "bookSourceName": "菠萝包",
   "bookSourceType": 0,
   "bookSourceUrl": "https://book.sfacg.com##发现",
@@ -7962,7 +7962,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·轻小说",
+  "bookSourceGroup": "小说",
   "bookSourceName": "安轻小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://minipapi.sfacg.com#",
@@ -8021,7 +8021,7 @@
  },
  {
   "bookSourceComment": "// Error: 源地址不是http链接\n\n2025/6/18\nby天天的鸟蛋蛋\n正文 by世界 by柚屿",
-  "bookSourceGroup": "小说·轻小说",
+  "bookSourceGroup": "小说",
   "bookSourceName": "哔哩轻",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.bilinovel.com",
@@ -8073,7 +8073,7 @@
  },
  {
   "bookSourceComment": "// Error: 源地址不是http链接\n\n-聆听月与悦 . 25-8.15\n-\n\t\n-app链接(三十天有效期)：\n https://www.123865.com/s/ASCSjv-z7QTv",
-  "bookSourceGroup": "小说·轻小说",
+  "bookSourceGroup": "小说",
   "bookSourceName": "轻文库小说",
   "bookSourceType": 0,
   "bookSourceUrl": "http://app.wenku8.com/android.php",
@@ -8135,7 +8135,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "晋江文学1",
   "bookSourceType": 0,
   "bookSourceUrl": "http://android.jjwxc.net/",
@@ -8180,7 +8180,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "若初文学",
   "bookSourceType": 0,
   "bookSourceUrl": "http://www.ruochu.com#嘚嘚21.0201",
@@ -8222,7 +8222,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "晋江小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.jjwxc.net",
@@ -8299,7 +8299,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "潇湘书院",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.xxsy.net/",
@@ -8362,7 +8362,7 @@
  },
  {
   "bookSourceComment": "//曦灵",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "言情小说吧",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.xs8.cn",
@@ -8426,7 +8426,7 @@
  },
  {
   "bookSourceComment": "//2024.10.30 自动获取搜索url ◎夜泽川◎",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "就爱言情",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.92yanqing.com",
@@ -8487,7 +8487,7 @@
  },
  {
   "bookSourceComment": "不是我做的，我只是复制，因为有些晋江的书源有的有问题，所以我就把没问题的一些合并起来了",
-  "bookSourceGroup": "小说·言情女频",
+  "bookSourceGroup": "小说",
   "bookSourceName": "晋江[apps]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://apps.jjwxc.net",
@@ -8543,7 +8543,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·耽美百合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "耽美小说网",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.blxsw.cc",
@@ -8592,7 +8592,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·耽美百合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "耽美小说",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.blxsw.cc#",
@@ -8635,7 +8635,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·耽美百合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "书耽[搜索]",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.shubl.com#",
@@ -8703,7 +8703,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·耽美百合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "书耽中文",
   "bookSourceType": 0,
   "bookSourceUrl": "http://m.shubl.com",
@@ -8758,7 +8758,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "小说·耽美百合",
+  "bookSourceGroup": "小说",
   "bookSourceName": "书耽",
   "bookSourceType": 0,
   "bookSourceUrl": "http://m.shubl.com#yc1101",
@@ -8815,7 +8815,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "知音漫客",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.zymk.cn",
@@ -8858,7 +8858,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "酸奶漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.1kkk.com",
@@ -8908,7 +8908,7 @@
  },
  {
   "bookSourceComment": "天天的鸟蛋蛋 2025/9/30",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "学外漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.xwmanhua.com",
@@ -8949,7 +8949,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "好看漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.9comic.cn/",
@@ -9000,7 +9000,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "奈奈",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.nncos.com/",
@@ -9044,7 +9044,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "名著阅读（优）",
   "bookSourceType": 2,
   "bookSourceUrl": "https://api.520diandu.com/",
@@ -9082,7 +9082,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "全免漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://api-cdn.kaimanhua.com",
@@ -9136,7 +9136,7 @@
  },
  {
   "bookSourceComment": "<js>\nlet list=[]\nfor(var i=result.length-1;i>=0;i--){list.push(result[i])}\nlist\n</js>\nhttps://gmh1234.wszwhg.net/images/comic/1003/2004307/16877851447VZ0P-XQ05r7au1N.jpg\nclass.clearfix@tag.script[0]@html\n<js>\nstr=String(result).replace('<script>;','').replace('</script>','')\neval(String(str))\ncookie.removeCookie('https://m.gmh1234.com')\nvar list=[];\nvar html=\"\";\nfor(i in chapterImages){\n\tstr=pageImage.replace(/images.*/,'')+chapterPath+chapterImages[i];\n\t\n\thtml += '<img src=\"'+str+'\">\\n'\n\t}\n</js>\nhtml\n",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "星辰漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.gmh1234.com/",
@@ -9185,7 +9185,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "全免漫画（优）",
   "bookSourceType": 2,
   "bookSourceUrl": "https://api-cdn.kaimanhua.com/",
@@ -9243,7 +9243,7 @@
  },
  {
   "bookSourceComment": "2025/5/13\nby天天的鸟蛋蛋 \n2025/10/2 辞&柚屿&小寒&另一个书友圈 技术指导 CJ’sPig算法提供 天天的鸟蛋蛋 解密\n2025/10/29 库存 合并方法jslib ",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "（favcomic）喜漫漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.favcomic.net",
@@ -9287,7 +9287,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋 2025/04/20\n使用明月大佬的多线路选择器\n新包子漫画\n",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "G社漫画/包子漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://manhuafree.com",
@@ -9338,7 +9338,7 @@
  },
  {
   "bookSourceComment": "by天天的鸟蛋蛋\n同模板：https://www.haoduoman.com\nwebView解密 ",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "漫画鱼",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.manhuayu8.com",
@@ -9380,7 +9380,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "武芊漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://comic.mkzcdn.com",
@@ -9433,7 +9433,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "漫画吧网",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.manhuaba.com/",
@@ -9479,7 +9479,7 @@
  {
   "bookSourceName": "comick",
   "bookSourceUrl": "https://comick.art",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 comick v1.2.0；英文漫画，章节默认英文（lang=en），图片需 Referer",
   "searchUrl": "https://comick.art/api/search?q={{key}}",
@@ -9525,7 +9525,7 @@
  {
   "bookSourceName": "Komiic",
   "bookSourceUrl": "https://komiic.cc",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 Komiic v1.0.8；游客可用，图片票据约 30 分钟有效",
   "searchUrl": "https://komiic.cc/api/query,{\"method\":\"POST\",\"body\":\"{\\\"operationName\\\":\\\"searchComicAndAuthorQuery\\\",\\\"variables\\\":{\\\"keyword\\\":\\\"{{key}}\\\"},\\\"query\\\":\\\"query searchComicAndAuthorQuery($keyword: String!) { searchComicsAndAuthors(keyword: $keyword) { comics { id title status year imageUrl authors { id name } categories { id name } } authors { id name } } }\\\"}\",\"headers\":{\"Content-Type\":\"application/json\",\"Referer\":\"https://komiic.cc/\"}}",
@@ -9567,7 +9567,7 @@
  {
   "bookSourceName": "包子漫画",
   "bookSourceUrl": "https://cn.webmota.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 包子漫画 v1.2.1",
   "enabled": true,
@@ -9607,7 +9607,7 @@
  {
   "bookSourceName": "动漫屋",
   "bookSourceUrl": "https://m.dm5.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 动漫屋 v7.0.4",
   "enabled": true,
@@ -9647,7 +9647,7 @@
  {
   "bookSourceName": "再漫画",
   "bookSourceUrl": "https://v4api.zaimanhua.com/app/v1/",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 再漫画 v1.0.2",
   "enabled": true,
@@ -9686,7 +9686,7 @@
  {
   "bookSourceName": "热辣漫画",
   "bookSourceUrl": "https://api.2024manga.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 热辣漫画 v1.0.0",
   "enabled": true,
@@ -9732,7 +9732,7 @@
  {
   "bookSourceName": "动漫啦",
   "bookSourceUrl": "https://www.dongman.la",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 动漫啦 v1.0.5",
   "enabled": true,
@@ -9770,7 +9770,7 @@
  {
   "bookSourceName": "瓜子漫画",
   "bookSourceUrl": "https://www.guazimanhua.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 瓜子漫画 v1.0.4",
   "enabled": true,
@@ -9811,7 +9811,7 @@
  {
   "bookSourceName": "图库漫画",
   "bookSourceUrl": "https://www.tuku.cc",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 图库漫画 v1.0.1",
   "exploreUrl": "",
@@ -9855,7 +9855,7 @@
  {
   "bookSourceName": "W漫画",
   "bookSourceUrl": "https://www.wmanhua.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 W漫画 v1.0.3",
   "exploreUrl": "",
@@ -9899,7 +9899,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "看漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.kanman.com",
@@ -9948,7 +9948,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "漫客栈子",
   "bookSourceType": 2,
   "bookSourceUrl": "http://comic.mkzhan.com",
@@ -9999,7 +9999,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "快看漫画",
   "bookSourceType": 2,
   "bookSourceUrl": "https://m.kuaikanmanhua.com/",
@@ -10050,7 +10050,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "漫客栈吧",
   "bookSourceType": 2,
   "bookSourceUrl": "https://comic.mkzhan.com/",
@@ -10097,7 +10097,7 @@
  {
   "bookSourceName": "4399漫画网",
   "bookSourceUrl": "http://www.4399manhua.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 4399漫画网 v1.0.3",
   "exploreUrl": "",
@@ -10141,7 +10141,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceName": "铅笔漫画（优）",
   "bookSourceType": 2,
   "bookSourceUrl": "http://www.xmanhua.com#Haxc1107",
@@ -10199,7 +10199,7 @@
  {
   "bookSourceName": "少年ジャンプ＋",
   "bookSourceUrl": "https://shonenjumpplus.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 少年ジャンプ＋ v1.2.0 | 注：超200话的系列目录可能截断，部分章节需购买",
   "exploreUrl": "",
@@ -10244,7 +10244,7 @@
  {
   "bookSourceName": "サンデーうぇぶり",
   "bookSourceUrl": "https://www.sunday-webry.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 サンデーうぇぶり v1.0.0 | 注：目录只取最近约100条，长篇中间章节可能缺失",
   "exploreUrl": "",
@@ -10288,7 +10288,7 @@
  {
   "bookSourceName": "咚漫",
   "bookSourceUrl": "https://www.dongmanmanhua.cn",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 咚漫 v1.0.6",
   "enabled": true,
@@ -10326,7 +10326,7 @@
  {
   "bookSourceName": "漫小肆",
   "bookSourceUrl": "https://www.mxshm.top",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 漫小肆 v1.0.0",
   "enabled": true,
@@ -10364,7 +10364,7 @@
  {
   "bookSourceName": "LINE WEBTOON",
   "bookSourceUrl": "https://www.webtoons.com",
-  "bookSourceGroup": "漫画·综合",
+  "bookSourceGroup": "漫画",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 LINE WEBTOON v1.0.0",
   "exploreUrl": "",
@@ -10406,7 +10406,7 @@
   }
  },
  {
-  "bookSourceGroup": "成人小说",
+  "bookSourceGroup": "成人",
   "bookSourceName": "18笔趣阁",
   "bookSourceType": 0,
   "bookSourceUrl": "https://www.bqgns.com",
@@ -10445,7 +10445,7 @@
  },
  {
   "bookSourceComment": "壬二酸 目录下一页by辞暮🍏",
-  "bookSourceGroup": "成人小说",
+  "bookSourceGroup": "成人",
   "bookSourceName": "po18文学壬二酸",
   "bookSourceType": 0,
   "bookSourceUrl": "https://m.po18co.com/",
@@ -10510,7 +10510,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "18mh",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.18mh.net",
@@ -10567,7 +10567,7 @@
   "weight": 0
  },
  {
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "漫蛙",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.manwaku.com/",
@@ -10610,7 +10610,7 @@
  },
  {
   "bookSourceComment": "",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "鸟鸟韩漫",
   "bookSourceType": 2,
   "bookSourceUrl": "https://nnhanman9.com",
@@ -10657,7 +10657,7 @@
  },
  {
   "bookSourceComment": "//2025.4.16 by.◎辞晨◎",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "MANHUA18",
   "bookSourceType": 2,
   "bookSourceUrl": "https://manhwa18.cc/",
@@ -10695,7 +10695,7 @@
  },
  {
   "bookSourceComment": "漫画发布页：https://wn01.link/\n1⃣️无需翻墙，国内直连\n2⃣️漫画没加载出来尝试刷新一下\n3⃣️脸黑🌚刷不出来的，别用wifi，用流量看。",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "绅士漫画（优+++）",
   "bookSourceType": 2,
   "bookSourceUrl": "https://www.wnacg.ru/",
@@ -10742,7 +10742,7 @@
  },
  {
   "bookSourceComment": "发布页\nwww.hmfby.com",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceName": "无遮韩漫",
   "bookSourceType": 2,
   "bookSourceUrl": "http://www.wxzhm.top/",
@@ -10792,7 +10792,7 @@
  {
   "bookSourceName": "jcomic.net",
   "bookSourceUrl": "https://jcomic.net",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 jcomic.net v1.0.0",
   "exploreUrl": "",
@@ -10836,7 +10836,7 @@
  {
   "bookSourceName": "nhentai",
   "bookSourceUrl": "https://nhentai.net",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 nhentai v1.1.0",
   "searchUrl": "https://nhentai.net/api/v2/search?query={{key}}&page={{page}}&sort=date",
@@ -10878,7 +10878,7 @@
  {
   "bookSourceName": "H-Comic",
   "bookSourceUrl": "https://h-comic.com",
-  "bookSourceGroup": "成人漫画",
+  "bookSourceGroup": "成人",
   "bookSourceType": 2,
   "bookSourceComment": "转自 Venera 源库 H-Comic v1.0.0",
   "searchUrl": "https://h-comic.com/?q={{key}}&tag=&page={{page}}",
